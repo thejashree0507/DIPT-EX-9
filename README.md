@@ -59,9 +59,9 @@ Compare the original, eroded, and dilated images.
 
 ## Developed By
 
-**Name:** ____________________________
+**Name:** THEJASHREE S
 
-**Register No:** ______________________
+**Register No:** 212224240175
 
 ## Output
 
